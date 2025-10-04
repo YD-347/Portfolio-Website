@@ -94,15 +94,18 @@
         <p>LinkedIn: <a href="https://linkedin.com" target="_blank">LinkedIn Profile</a></p>
         <p>GitHub: <a href="https://github.com/YD-347" target="_blank">GitHub Profile</a></p>
         <p>Mobile no: 7820802224</p>
-        <form id="contactForm" netlify>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
-            <button type="submit">Send</button>
-        </form>
+       <form name="contact" id="contactForm" data-netlify="true">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        
+        <button type="submit">Send</button>
+    </form>
         <p id="formMessage"></p>
     </section>
 
