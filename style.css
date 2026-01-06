@@ -298,41 +298,44 @@ footer {
     text-shadow: 0 0 10px #1E90FF, 0 0 20px #00CFFF;
 }
 
-.project {
-    background: #11182A;
-    padding: 20px;
-    border-radius: 8px;
-    position: relative;
-    overflow: hidden;
-    transition: transform 0.3s ease;
+
+#projects {
+    background: #1C1F3A;
 }
 
-.project:hover {
-    transform: translateY(-5px);
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project {
+    background: #11182A;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 207, 255, 0.2);
 }
 
 .project h3 {
-    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    margin-top: 0;
+    color: #00CFFF;
+    font-size: 1.2rem;
 }
 
 .project p {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    right: 20px;
-    transform: translateY(150%);
-    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.4s;
-    opacity: 0;
+    color: #ADD8E6;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
 }
 
-.project:hover h3 {
-    transform: translateY(-25px);
+.project .tech {
+    font-size: 0.85rem;
+    color: #EAEAEA;
+    font-weight: bold;
 }
 
-.project:hover p {
-    transform: translateY(0);
-    opacity: 1;
-}
 
 .certificate-gallery {
     display: grid;
